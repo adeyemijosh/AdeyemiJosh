@@ -5,7 +5,7 @@
 ###
 
 <h4 align="center">
-Software engineer working across **Mobile, backend, Blockchain and AI**. I build products end to end: the smart contract, the API behind it, and the app in your pocket.
+Software engineer working across Mobile, backend, Blockchain and AI. I build products end to end: the smart contract, the API behind it, and the app in your pocket.
 </h4>
 
 ###
