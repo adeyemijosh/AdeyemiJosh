@@ -5,7 +5,7 @@
 ###
 
 <h4 align="center">
-I'm Adeyemi Josh a Software Engineer and Blockchain Developer building decentralized applications, smart contracts, and backend systems. I write clean code, think in systems, and enjoy turning complex problems into elegant solutions. Whether it's Solidity on-chain or Python off-chain, I bring the same precision to every layer of the stack. Open to collaborations, interesting problems, and building things that matter.
+Software engineer working across **Mobile, backend, Blockchain and AI**. I build products end to end: the smart contract, the API behind it, and the app in your pocket.
 </h4>
 
 ###
